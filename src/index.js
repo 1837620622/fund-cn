@@ -365,7 +365,7 @@ body{font-family:'Noto Sans SC',system-ui,sans-serif;background:var(--bg);color:
 
 <footer class="footer">
   <div class="footer-brand">POWERED BY 万能程序员</div>
-  <div class="footer-contact">反馈问题 | 微信：<a href="#">1837620622</a>（备注来意）</div>
+  <div class="footer-contact">反馈问题 | 邮箱：<a href="mailto:chuankangkk1@gmail.com">chuankangkk1@gmail.com</a>（备注来意）</div>
   <div class="footer-links"><a href="https://fund.chuankangkk.top/" target="_blank">国外基金版</a></div>
 </footer>
 
